@@ -29,6 +29,26 @@ The notebook:
 
 ---
 
+### sem_de_ie_te.ipynb
+
+A small learning notebook exploring **Structural Equation Models (SEM)** and the decomposition of causal effects into:
+
+- Direct Effect (DE)
+- Indirect Effect (IE)
+- Total Effect (TE)
+
+The notebook defines a simple causal system with a confounder, treatment, mediator, and outcome.  
+Using a synthetic dataset generated from the structural equations, it estimates the coefficients and reconstructs:
+
+- the **direct effect**
+- the **mediated (indirect) effect**
+- the **total causal effect**
+
+This illustrates how SEM can be used to understand **causal pathways and mediation effects** in a causal graph.
+
+---
+
+
 ### latex/
 A folder containing personal **LaTeX-exported course notes and exam preparation material** in PDF format.
 
